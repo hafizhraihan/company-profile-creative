@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STUDIO | Architectural Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;700;800&amp;family=Hanken+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#858383",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "on-surface-variant": "#4c4546",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "surface-container": "#eeeeee",
+                    "inverse-primary": "#c6c6c6",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#e5e2e1",
+                    "on-surface": "#1a1c1c",
+                    "error-container": "#ffdad6",
+                    "surface": "#f9f9f9",
+                    "surface-dim": "#dadada",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "surface-container-low": "#f3f3f4",
+                    "outline-variant": "#cfc4c5",
+                    "tertiary-container": "#1c1b1b",
+                    "surface-bright": "#f9f9f9",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#e2e2e2",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#dfe0e0",
+                    "surface-container-high": "#e8e8e8",
+                    "surface-container-highest": "#e2e2e2",
+                    "secondary-fixed": "#e2e2e2",
+                    "primary-container": "#1b1b1b",
+                    "outline": "#7e7576",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "on-primary-fixed-variant": "#474747",
+                    "primary": "#000000",
+                    "inverse-surface": "#2f3131",
+                    "tertiary": "#000000",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#5e5e5e",
+                    "on-background": "#1a1c1c",
+                    "on-primary-fixed": "#1b1b1b",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e2e2e2",
+                    "on-primary-container": "#848484",
+                    "inverse-on-surface": "#f0f1f1",
+                    "background": "#f9f9f9",
+                    "secondary": "#5d5f5f",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-secondary-container": "#616363"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1440px",
+                    "margin-mobile": "24px",
+                    "unit": "8px",
+                    "section-gap": "128px",
+                    "gutter-desktop": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "label-bold": ["Hanken Grotesk"],
+                    "headline-md": ["Sora"],
+                    "headline-lg": ["Sora"],
+                    "display-lg-mobile": ["Sora"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-lg": ["Sora"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                    "label-bold": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(12, minmax(0, 1fr));
+            gap: 32px;
+        }
+        .tab-active {
+            border-bottom: 2px solid #000;
+        }
+        .fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="bg-surface dark:bg-primary border-b border-primary dark:border-on-primary docked full-width top-0 z-50">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-8 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-on-primary">STUDIO</div>
+<div class="hidden md:flex items-center gap-gutter-desktop">
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-primary dark:text-on-primary font-bold border-b-2 border-primary dark:border-on-primary pb-1 transition-all duration-200 ease-in-out" href="portfolio.html">Portfolio</a>
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary font-label-bold text-label-bold px-8 py-3 rounded-full hover:bg-white hover:text-black border-2 border-black transition-all duration-300">
+                Hire Us
+            </button>
+</nav>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-container-max mx-auto px-margin-desktop pt-32">
+<!-- Hero Intro -->
+<section class="mb-section-gap">
+<div class="max-w-4xl">
+<h1 class="font-display-lg text-display-lg mb-8">Selected works.</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl">
+                    We specialize in constructing visual identities that command presence. Our methodology is rooted in architectural precision and minimalist restraint.
+                </p>
+</div>
+</section>
+<!-- Tabbed Interface -->
+<section class="mb-section-gap">
+<div class="flex flex-col gap-12">
+<!-- Filters -->
+<div class="flex gap-12 border-b border-outline-variant pb-4 overflow-x-auto whitespace-nowrap scrollbar-hide">
+<button class="tab-btn font-label-bold text-label-bold uppercase tracking-widest text-primary border-b-2 border-primary pb-4 transition-all duration-300" id="btn-all" onclick="switchTab('all')">All Projects</button>
+<button class="tab-btn font-label-bold text-label-bold uppercase tracking-widest text-secondary hover:text-primary pb-4 transition-all duration-300" id="btn-logo" onclick="switchTab('logo')">Logo</button>
+<button class="tab-btn font-label-bold text-label-bold uppercase tracking-widest text-secondary hover:text-primary pb-4 transition-all duration-300" id="btn-branding" onclick="switchTab('branding')">Branding</button>
+<button class="tab-btn font-label-bold text-label-bold uppercase tracking-widest text-secondary hover:text-primary pb-4 transition-all duration-300" id="btn-packaging" onclick="switchTab('packaging')">Packaging</button>
+</div>
+<!-- Grid -->
+<div class="portfolio-grid" id="portfolio-grid">
+<!-- Item 1: Branding -->
+<div class="portfolio-item col-span-12 md:col-span-8 group cursor-pointer" data-category="branding">
+<div class="relative overflow-hidden rounded-xl border border-primary aspect-[16/9] mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sophisticated minimalist branding project displayed in a clean, high-fashion aesthetic. The visual features heavy black typography on a textured white paper background with subtle geometric shadows. The lighting is cold and professional, highlighting the crisp edges and architectural layout of the brand guide." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeTDYYER2xdhz9gJRJuiRtXcapp6N86-Wmgy0DUUx1jMZovIIuzVUEr1zVyqDpD1BY10x303LuoZ6G-Cmzf59bQub57yTrcOk5xomVFrC9knbbX1S6IXnwoP-LoQJhcQjFcwvssJNQF6ToHUU_DY0dOkMyDuYHfOwKnTYfYOW2-mqa2Kocfl813xAgZYsw2vkysmXTF9YFLl7TYqNnJf6McsRIVn2HQrM762UyixGhefelK-whrsFsUXyoNhifpN-R6ixD46LL7k8m"/>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Monolith Identity</h3>
+<p class="font-body-md text-body-md text-secondary">Complete visual ecosystem for a premium concrete manufacturer.</p>
+</div>
+<!-- Item 2: Logo -->
+<div class="portfolio-item col-span-12 md:col-span-4 group cursor-pointer" data-category="logo">
+<div class="relative overflow-hidden rounded-xl border border-primary aspect-square mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A bold, modern minimalist logo design centered on a pure black background. The symbol is a sharp, geometric abstraction of an 'A' formed by intersecting white lines of varying thickness. The overall composition is stark, powerful, and reflects a high-contrast architectural influence with flawless vector execution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU6AeyaRv8olauTISiD2dMgU-aGRB68MbLQ0cLy0PhN4oGmXHhs00pYt1MduI6P0IfVKh2K9PskdYNzIIwvrBSVSQHHKpKGVpsvSEvglVuUNAz1u1GnQiWAdUEsB79yCNyyxgnkKcT2Caexalkh0R1_AOPeRRRtdhgbNZju5sYveTTgbRj2jTg-rMLds5W512A6YbNcrVH55ybqYgwIpcQt1l4txAnspN3_XtkahG1krO3Yd5uesqU_tCue2_FWyCFz3EWLtER5aUG"/>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Alpha Mark</h3>
+<p class="font-body-md text-body-md text-secondary">Structural geometry for a fintech startup.</p>
+</div>
+<!-- Item 3: Packaging -->
+<div class="portfolio-item col-span-12 md:col-span-4 group cursor-pointer" data-category="packaging">
+<div class="relative overflow-hidden rounded-xl border border-primary aspect-square mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Premium minimalist product packaging for high-end skincare. The containers are matte black glass with stark white san-serif labels. They are arranged on a polished black surface with sharp white directional lighting creating dramatic high-contrast reflections. The aesthetic is extremely clean, elite, and focuses on essential structural forms." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6dTISGhpF-WDnYl1e43nIBgWC-BtTWI85nSKGXpQI3WIx9nyt-Zq8_AG_MltxDsEyxnQ4jBqSkYw6TmZbp7ZnnGfNtyVJfKXa03ieI3HOVvcPfXhTw9h3WZox8GIP3dJppzFWS3vWi80xhWItNTiDbW1qbCXc5SMHIhskprhKG78DD_aUb1yl3I2NlkGRjyFUz5cCg1t2ZkwPimGb2HaOAwd8-AtdkrSJLGekJXXskH5O2SKLjCgDel_9f4_fp1hYHv0tVMEgBFC8"/>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Ethereal Skin</h3>
+<p class="font-body-md text-body-md text-secondary">Glass containers with monochrome typographic hierarchy.</p>
+</div>
+<!-- Item 4: Branding -->
+<div class="portfolio-item col-span-12 md:col-span-8 group cursor-pointer" data-category="branding">
+<div class="relative overflow-hidden rounded-xl border border-primary aspect-[16/9] mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sprawling desktop workspace featuring architectural plans and minimalist brand assets. The scene is shot from a top-down perspective with harsh light creating deep shadows across white paper surfaces and black office tools. The color palette is strictly binary, emphasizing a high-precision creative process and uncompromising modern design principles." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6K8lhCNm-kPLiSgMeyF7KBF-Qz-QQhJh8MULzYIncSkTyjI7t9kVjwpj2yf4BtwWKtdFIvH5knmyB_OA4T5Gcd4vE16qgbp8cdRLGjbpIRtoUTqXPo0Gbc-hxLbvXCjWmyhIiE_aGMbT-1rwVO3PATPVKaMatUzSQRhX3HCJhG52-8D0VZmAtdTQt8HQkefRd7KJx8hBVdC6PxtPqH_Cx_HRn5G5bnegzHbpxzMpbaaH9GD1ASO_8cq87WtecH7cyV69hY-W3-6P6"/>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Nexus Gallery</h3>
+<p class="font-body-md text-body-md text-secondary">Art direction and wayfinding for a modern art institution.</p>
+</div>
+<!-- Item 5: Logo -->
+<div class="portfolio-item col-span-12 md:col-span-6 group cursor-pointer" data-category="logo">
+<div class="relative overflow-hidden rounded-xl border border-primary aspect-video mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up detail of a debossed black logo on a thick white cardstock. The mark features intricate interlocking geometric shapes with razor-sharp edges. The lighting is low-angle, emphasizing the physical texture and depth of the letterpress print. The overall mood is tactile, elite, and deeply focused on the raw materiality of design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXhL5c68TW1Z97Cp4n7UvvxUmy6eb9wODfzYOYFCGHvaRQ6drI172Kz_AweuywBcz6HoB7uyq-eQ8Qu1cMFBehkkqtxgyU97qfLSF9X3zJnXRxUMVY0wpsCYJ2D8ohGxfac6wZKLLDZVhTQiispiQkubT64MujgZREykwKeGnhVCRoSEzp-6UlbsJXemz4IEgnaQnX12tgeTE2rm9uaDdtyWvgOj1vnYpeyhcGvOX3mi3ugOVfdeE91Z7NteSkkaiDftvj2tzRGY86"/>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Vortex Logotype</h3>
+<p class="font-body-md text-body-md text-secondary">Custom letterforms for an audio engineering firm.</p>
+</div>
+<!-- Item 6: Packaging -->
+<div class="portfolio-item col-span-12 md:col-span-6 group cursor-pointer" data-category="packaging">
+<div class="relative overflow-hidden rounded-xl border border-primary aspect-video mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Innovative sustainable packaging concepts using recycled gray pulp and bold black ink stamps. The boxes are arranged in an asymmetrical bento-grid style on a white gallery floor. Bright, diffused studio lighting creates soft shadows, maintaining a high-key minimalist vibe while emphasizing the bold, unapologetic typography and raw structural honesty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1sRxX_eH5gk3fJOK2s7XUESM0x7aUpUXiE6yZ0chYQbkNuBhsJSQx7G95ygobej4xUfxWf-VO6jXAQg6RjTy9Myc56ZMhhn0RTfpgckE0x11qpoA6muNoqYbi7esnpJGSPInEeXSEUkbcYQKaEmOhpuD7Tmmu4RK5vLoGVlZg1ILIwL8gl1f3eI-mKCC-8BpdNLMhFxX8ZQpdnHvgj9IO_1S1O5XxlpLwmyIHv8WNZCCbyeOK-PeK_pKgzMXXorKzIQfxLtycXyRr"/>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Terra Pack</h3>
+<p class="font-body-md text-body-md text-secondary">Biodegradable housing for a sustainable furniture brand.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="mb-section-gap py-32 bg-primary rounded-xl text-center text-on-primary border border-primary">
+<h2 class="font-display-lg text-display-lg mb-8">Ready to build?</h2>
+<p class="font-body-lg text-body-lg mb-12 max-w-xl mx-auto opacity-80">
+                Let's discuss how we can transform your vision into a structural reality.
+            </p>
+<button class="bg-white text-black font-label-bold text-label-bold px-12 py-5 rounded-full hover:bg-black hover:text-white border-2 border-white transition-all duration-300 uppercase tracking-widest">
+                Start Project
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-surface-container-highest w-full rounded-t-lg border-t border-primary dark:border-outline mt-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-margin-desktop py-section-gap max-w-container-max mx-auto gap-gutter-desktop">
+<div class="flex flex-col gap-8">
+<div class="font-headline-lg text-headline-lg text-on-primary dark:text-on-surface">STUDIO</div>
+<div class="font-label-bold text-label-bold text-on-primary/70 dark:text-on-surface/70 uppercase tracking-widest">
+                    © <span id="year"></span> ARCHITECTURAL STUDIO. ALL RIGHTS RESERVED.
+                </div>
+</div>
+<div class="flex flex-wrap gap-12">
+<div class="flex flex-col gap-4">
+<span class="text-on-primary font-label-bold">Follow</span>
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-primary/70 dark:text-on-surface/70 hover:text-on-primary dark:hover:text-primary transition-opacity" href="#">Instagram</a>
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-primary/70 dark:text-on-surface/70 hover:text-on-primary dark:hover:text-primary transition-opacity" href="#">LinkedIn</a>
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-primary/70 dark:text-on-surface/70 hover:text-on-primary dark:hover:text-primary transition-opacity" href="#">Twitter</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-on-primary font-label-bold">Contact</span>
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-primary/70 dark:text-on-surface/70 hover:text-on-primary dark:hover:text-primary transition-opacity" href="mailto:hello@studio.com">hello@studio.com</a>
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-primary/70 dark:text-on-surface/70 hover:text-on-primary dark:hover:text-primary transition-opacity" href="#">Privacy</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        function switchTab(category) {
+            // Update Tab UI
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('text-primary', 'border-b-2', 'border-primary');
+                btn.classList.add('text-secondary');
+            });
+
+            const activeBtn = document.getElementById(`btn-${category}`);
+            activeBtn.classList.remove('text-secondary');
+            activeBtn.classList.add('text-primary', 'border-b-2', 'border-primary');
+
+            // Filter Projects
+            const items = document.querySelectorAll('.portfolio-item');
+            items.forEach(item => {
+                item.style.display = 'none';
+                item.classList.remove('fade-in');
+                
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                    // Trigger reflow for animation
+                    void item.offsetWidth;
+                    item.classList.add('fade-in');
+                }
+            });
+        }
+
+        // Initialize with 'all'
+        window.onload = () => {
+            switchTab('all');
+            document.getElementById('year').textContent = new Date().getFullYear();
+        };
+    </script>
+</body></html>

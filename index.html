@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STUDIO | Architectural Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#858383",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "on-surface-variant": "#4c4546",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "surface-container": "#eeeeee",
+                    "inverse-primary": "#c6c6c6",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#e5e2e1",
+                    "on-surface": "#1a1c1c",
+                    "error-container": "#ffdad6",
+                    "surface": "#f9f9f9",
+                    "surface-dim": "#dadada",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "surface-container-low": "#f3f3f4",
+                    "outline-variant": "#cfc4c5",
+                    "tertiary-container": "#1c1b1b",
+                    "surface-bright": "#f9f9f9",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#e2e2e2",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#dfe0e0",
+                    "surface-container-high": "#e8e8e8",
+                    "surface-container-highest": "#e2e2e2",
+                    "secondary-fixed": "#e2e2e2",
+                    "primary-container": "#1b1b1b",
+                    "outline": "#7e7576",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "on-primary-fixed-variant": "#474747",
+                    "primary": "#000000",
+                    "inverse-surface": "#2f3131",
+                    "tertiary": "#000000",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#5e5e5e",
+                    "on-background": "#1a1c1c",
+                    "on-primary-fixed": "#1b1b1b",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e2e2e2",
+                    "on-primary-container": "#848484",
+                    "inverse-on-surface": "#f0f1f1",
+                    "background": "#f9f9f9",
+                    "secondary": "#5d5f5f",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-secondary-container": "#616363"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1440px",
+                    "margin-mobile": "24px",
+                    "unit": "8px",
+                    "section-gap": "128px",
+                    "gutter-desktop": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "label-bold": ["Hanken Grotesk"],
+                    "headline-md": ["Sora"],
+                    "headline-lg": ["Sora"],
+                    "display-lg-mobile": ["Sora"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-lg": ["Sora"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                    "label-bold": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: fit-content;
+            animation: marquee 30s linear infinite;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pill-button-transition {
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="bg-surface fixed top-0 left-0 right-0 z-50 border-b border-primary">
+<div class="flex justify-between items-center w-full px-6 md:px-margin-desktop py-8 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary">STUDIO</div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md" href="index.html">Home</a>
+<a class="text-secondary font-body-md text-body-md hover:text-primary transition-colors duration-300" href="portfolio.html">Portfolio</a>
+<a class="text-secondary font-body-md text-body-md hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="pill-button-transition bg-primary text-on-primary px-8 py-3 rounded-full font-label-bold text-label-bold uppercase hover:bg-white hover:text-primary border-2 border-primary">
+                Hire Us
+            </button>
+</div>
+</nav>
+<main class="pt-[112px]">
+<!-- Section 1: Bold Hero -->
+<section class="min-h-[819px] flex flex-col justify-center items-center text-center px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto overflow-hidden relative">
+<div class="absolute inset-0 z-0 opacity-10 pointer-events-none">
+
+</div>
+<div class="relative z-10 w-full max-w-5xl">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg uppercase tracking-tighter text-primary mb-12">
+                    Defying <span class="block">Gravity.</span> Creating <span class="block">Space.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto mb-16">
+                    A multi-disciplinary architectural laboratory dedicated to the pursuit of structural purity and atmospheric resonance. We design for the future, today.
+                </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<button class="pill-button-transition w-full md:w-auto bg-primary text-on-primary px-10 py-5 rounded-full font-label-bold text-label-bold uppercase hover:bg-transparent hover:text-primary border-[1.5px] border-primary">
+                        View Projects
+                    </button>
+<button class="pill-button-transition w-full md:w-auto bg-transparent text-primary px-10 py-5 rounded-full font-label-bold text-label-bold uppercase border-[1.5px] border-primary hover:bg-primary hover:text-on-primary">
+                        Our Process
+                    </button>
+</div>
+</div>
+</section>
+<!-- Section 2: Scrolling Logos -->
+<section class="py-24 bg-white overflow-hidden border-t border-b border-primary/10">
+<div class="font-label-bold text-label-bold text-center uppercase tracking-widest text-secondary/50 mb-12">
+                Trusted by Global Innovators
+            </div>
+<div class="relative flex overflow-x-hidden">
+<div class="animate-marquee whitespace-nowrap flex items-center gap-16">
+<img src="img/binus.png" alt="Binus" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/google.png" alt="Google" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/binus.png" alt="Binus" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/google.png" alt="Google" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/binus.png" alt="Binus" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/google.png" alt="Google" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+</div>
+<div aria-hidden="true" class="animate-marquee whitespace-nowrap flex items-center gap-16 ml-24">
+<img src="img/binus.png" alt="Binus" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/google.png" alt="Google" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/binus.png" alt="Binus" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/google.png" alt="Google" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/binus.png" alt="Binus" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+<img src="img/google.png" alt="Google" class="h-16 md:h-20 w-auto flex-shrink-0 object-contain opacity-50 hover:opacity-100 transition-opacity cursor-default select-none"/>
+</div>
+</div>
+</section>
+<!-- Section 3: About Us -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop items-end">
+<div class="md:col-span-7">
+<span class="font-label-bold text-label-bold text-primary uppercase block mb-8">The Studio Philosophy</span>
+<h2 class="font-headline-lg text-headline-lg md:text-6xl text-primary leading-tight mb-12">
+                        We believe architecture is not just building; it's the sculpting of light, time, and human behavior into a singular experience.
+                    </h2>
+</div>
+<div class="md:col-span-5 pb-4">
+<p class="font-body-lg text-body-lg text-secondary border-l-4 border-primary pl-8">
+                        Founded in 2012, our studio has operated at the intersection of avant-garde theory and precision engineering. We reject the ornamental in favor of the essential, creating spaces that feel as though they were carved from silence.
+                    </p>
+</div>
+</div>
+<div class="mt-24 aspect-[21/9] w-full rounded-xl overflow-hidden border border-primary relative group">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="A cinematic low-angle shot of a sharp, minimalist concrete skyscraper reaching into a clear blue sky. The building features clean horizontal lines and deep recesses, casting high-contrast shadows. The style is strictly architectural and modern, emphasizing the raw texture of the concrete against the brilliant sunlight. No people are present, focusing entirely on the structural integrity and geometric purity of the architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCkC1Dko5Ri7WjyZnSIp4EpCSA7ksr4iHNrUtrXuG-E9tYTWNmJyX_V_qG_BrJSpR1ojL08X8OhrvT2DAO5owQcz1FUAenYWJqe69Iv7npP2YE75B1EliB0KQbDg3GONUcYsfJ6hom9GBsCCJgc-qDjUZQG2EEbe1yrsAmmraC12bAXQn98zyfyY-7vDpnLaM9dGahQu7Luu5c6O91H5kTajCdkRTF_TQkjpg3EsdDpWgdEB8bf5MhGqbhyuJG3OFnEQ72ZaA5T_o5"/>
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+</section>
+<!-- Section 4: What We Do (Bento Grid Cards) -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap bg-surface-container-low">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-24 gap-8">
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase">Our Disciplines</h2>
+<p class="font-label-bold text-label-bold text-secondary max-w-sm">SYSTEMIC SOLUTIONS FOR THE BUILT ENVIRONMENT.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Service 1 -->
+<div class="group bg-white border border-primary rounded-xl p-10 md:p-12 flex flex-col justify-between hover:bg-primary transition-all duration-500 min-h-[400px]">
+<div>
+<span class="material-symbols-outlined text-4xl mb-8 group-hover:text-on-primary transition-colors" data-icon="architecture">architecture</span>
+<h3 class="font-headline-md text-headline-md text-primary group-hover:text-on-primary mb-6 transition-colors uppercase">Structural Masterplanning</h3>
+<p class="font-body-md text-body-md text-secondary group-hover:text-on-primary/70 transition-colors">
+                                Large-scale urban strategies that prioritize flow, sustainability, and aesthetic cohesion.
+                            </p>
+</div>
+<div class="mt-8">
+<span class="font-label-bold text-label-bold text-primary group-hover:text-on-primary tracking-widest uppercase">01 / Exploration</span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="group bg-white border border-primary rounded-xl p-10 md:p-12 flex flex-col justify-between hover:bg-primary transition-all duration-500 min-h-[400px]">
+<div>
+<span class="material-symbols-outlined text-4xl mb-8 group-hover:text-on-primary transition-colors" data-icon="diamond">diamond</span>
+<h3 class="font-headline-md text-headline-md text-primary group-hover:text-on-primary mb-6 transition-colors uppercase">Interior Curation</h3>
+<p class="font-body-md text-body-md text-secondary group-hover:text-on-primary/70 transition-colors">
+                                Bespoke material selections and custom furniture design tailored to specific spatial narratives.
+                            </p>
+</div>
+<div class="mt-8">
+<span class="font-label-bold text-label-bold text-primary group-hover:text-on-primary tracking-widest uppercase">02 / Atmosphere</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="group bg-white border border-primary rounded-xl p-10 md:p-12 flex flex-col justify-between hover:bg-primary transition-all duration-500 min-h-[400px]">
+<div>
+<span class="material-symbols-outlined text-4xl mb-8 group-hover:text-on-primary transition-colors" data-icon="lightbulb">lightbulb</span>
+<h3 class="font-headline-md text-headline-md text-primary group-hover:text-on-primary mb-6 transition-colors uppercase">Luminous Design</h3>
+<p class="font-body-md text-body-md text-secondary group-hover:text-on-primary/70 transition-colors">
+                                Advanced lighting simulations that treat photons as a primary construction material.
+                            </p>
+</div>
+<div class="mt-8">
+<span class="font-label-bold text-label-bold text-primary group-hover:text-on-primary tracking-widest uppercase">03 / Interaction</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary w-full rounded-t-lg border-t border-primary">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-6 md:px-margin-desktop py-section-gap max-w-container-max mx-auto gap-gutter-desktop">
+<div class="space-y-8 max-w-md">
+<div class="font-headline-lg text-headline-lg text-on-primary">STUDIO</div>
+<p class="font-body-md text-body-md opacity-70">
+                    Defining the next century of structural innovation. Join us in the pursuit of architectural excellence.
+                </p>
+</div>
+<div class="flex flex-col md:flex-row gap-16 md:gap-24">
+<div class="flex flex-col gap-4">
+<span class="font-label-bold text-label-bold text-on-primary uppercase tracking-widest opacity-50 mb-2">Connect</span>
+<a class="text-on-primary/70 font-label-bold text-label-bold uppercase tracking-widest hover:text-on-primary transition-opacity" href="#">Instagram</a>
+<a class="text-on-primary/70 font-label-bold text-label-bold uppercase tracking-widest hover:text-on-primary transition-opacity" href="#">LinkedIn</a>
+<a class="text-on-primary/70 font-label-bold text-label-bold uppercase tracking-widest hover:text-on-primary transition-opacity" href="#">Twitter</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-bold text-label-bold text-on-primary uppercase tracking-widest opacity-50 mb-2">Legal</span>
+<a class="text-on-primary/70 font-label-bold text-label-bold uppercase tracking-widest hover:text-on-primary transition-opacity underline" href="#">Privacy</a>
+<a class="text-on-primary/70 font-label-bold text-label-bold uppercase tracking-widest hover:text-on-primary transition-opacity underline" href="#">Terms</a>
+</div>
+</div>
+</div>
+<div class="w-full px-6 md:px-margin-desktop py-12 border-t border-white/10 max-w-container-max mx-auto">
+<p class="font-label-bold text-label-bold text-on-primary uppercase tracking-widest opacity-50">
+                © 2024 ARCHITECTURAL STUDIO. ALL RIGHTS RESERVED.
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interactions and hover effects
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                if (icon) {
+                    icon.style.fontVariationSettings = "'FILL' 1, 'wght' 500";
+                }
+            });
+            card.addEventListener('mouseleave', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                if (icon) {
+                    icon.style.fontVariationSettings = "'FILL' 0, 'wght' 400";
+                }
+            });
+        });
+
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>
